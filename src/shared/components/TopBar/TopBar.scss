@@ -1,0 +1,18 @@
+@reference "tailwindcss";
+
+.top-bar {
+    @apply bg-gray-800 text-white p-4;
+    &__logo {
+        @apply text-sm font-bold;
+    }
+}
+.top-bar .top-bar__menu {
+    @apply flex justify-end;
+}
+.top-bar__menu-item {
+    @apply text-gray-300 hover:text-gray-400 px-4 py-2;
+}
+
+.top-bar__menu-item.active {
+    @apply text-gray-400;
+}

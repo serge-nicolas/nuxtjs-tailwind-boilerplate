@@ -1,0 +1,72 @@
+{
+  "name": "MUDS 3D Game App",
+  "displayName": "MUDS - 3D Game Development Platform",
+  "version": "0.1.0",
+  "description": "A NuxtJS-based 3D game development platform using Babylon.js and Three.js",
+  "main": "src/app.vue",
+  "author": {
+    "name": "MUDS Development Team",
+    "email": "dev@muds.app"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/muds/muds-app.git"
+  },
+  "keywords": [
+    "nuxtjs",
+    "3d-games",
+    "babylonjs",
+    "threejs",
+    "typescript",
+    "vue3",
+    "tailwindcss",
+    "game-development",
+    "webgl",
+    "feature-sliced-design"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "config": {
+    "framework": "nuxt",
+    "version": "4.1.2",
+    "architecture": "feature-sliced-design",
+    "rendering": "spa",
+    "buildPreset": "node-server"
+  },
+  "features": {
+    "3d-engine": ["babylonjs", "threejs"],
+    "ui-framework": "vue3",
+    "styling": "tailwindcss",
+    "type-checking": "typescript",
+    "i18n": true,
+    "ssr": false,
+    "responsive": true,
+    "pwa": false
+  },
+  "directories": {
+    "src": "./src",
+    "pages": "./src/app/routes",
+    "layouts": "./src/app/layouts",
+    "components": "./src/shared/components",
+    "assets": "./assets",
+    "docs": "./docs"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "generate": "nuxt generate",
+    "test": "nuxt test",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck"
+  },
+  "meta": {
+    "created": "2025-09-18",
+    "lastModified": "2025-09-18",
+    "buildStatus": "passing",
+    "compatibilityDate": "2025-07-15"
+  }
+}
