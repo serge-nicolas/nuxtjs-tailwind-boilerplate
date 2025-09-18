@@ -2,7 +2,10 @@
   "name": "nuxt-app",
   "version": "0.1.0",
   "type": "module",
-  "private": true,
+  "private": false,
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
@@ -17,7 +20,9 @@
     "@nuxt/image": "1.11.0",
     "@nuxt/scripts": "0.11.13",
     "@nuxt/test-utils": "3.19.2",
+    "@nuxtjs/color-mode": "3.5.2",
     "@nuxtjs/i18n": "10.1.0",
+    "@nuxtjs/tailwindcss": "^6.14.0",
     "@tailwindcss/postcss": "^4.1.13",
     "@tailwindcss/vite": "^4.1.13",
     "@unhead/vue": "^2.0.3",
@@ -38,7 +43,17 @@
     "sass": "^1.92.1",
     "sass-embedded": "^1.92.1",
     "sass-loader": "^16.0.5",
+    "sharp": "^0.34.4",
     "typescript": "^5.9.2",
     "vite": "^7.1.5"
-  }
+  },
+  "description": "A Nuxt.js boilerplate project using Tailwind CSS for rapid web development",
+  "keywords": [
+    "nuxtjs",
+    "boilerplate",
+    "tailwindcss",
+    "vue",
+    "typescript",
+    "frontend"
+  ]
 }
