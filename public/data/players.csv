@@ -1,0 +1,11 @@
+id,name,team,species,mesh,intelligence,strength,moral,speed,skill,aggressivity,stamina
+iw5pf68i446rt1my2y40v6es,Grok,home,human,human.glb,56,30,48,90,44,58,96
+ymkrfddcr5terb7a9i7ungw2,Thud,home,human,human.glb,45,57,46,47,46,45,100
+b289s7506cvgh5e6lvpkvdjj,Brak,home,human,human.glb,41,50,47,43,48,46,100
+ops5i2jztttrpdwdab2t2d6u,Snik,home,human,human.glb,41,42,51,52,42,59,99
+h4vxuvv22hsogt5a6ymb6kp5,Vorg,home,human,human.glb,42,43,42,54,52,50,100
+dc0s0uwcox95puwt0bito4ro,Zult,away,human,human.glb,57,40,43,51,53,46,100
+t6l4xmcxesgjbcq1dyt9pare,Krag,away,human,human.glb,46,49,41,50,47,54,97
+kx0umb58hnzex4cst8frd273,Murp,away,human,human.glb,40,50,57,42,49,59,100
+q0ndd1uqu8hjsu4kduw8smf4,Dren,away,human,human.glb,56,47,47,49,57,55,99
+xb2t4fiowdysyl35jlsgo9qz,Flib,away,human,human.glb,58,40,54,51,49,57,92

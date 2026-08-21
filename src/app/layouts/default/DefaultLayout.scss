@@ -6,8 +6,5 @@
 }
 
 .content {
-    @apply flex-1 overflow-y-auto md:w-[60rem]  lg:w-[80rem] mx-auto;
-    @apply bg-gray-100 border border-gray-300 rounded-sm;
-    @apply p-4;
-    @apply shadow-md;
+    @apply flex-1 overflow-hidden md:w-[60rem]  lg:w-[80rem];
 }

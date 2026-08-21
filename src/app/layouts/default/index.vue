@@ -1,22 +1,16 @@
 <script setup lang="ts">
-import TopBar from "@components/TopBar/TopBarComponent";
-import BottomBar from "@components/BottomBar/BottomBarComponent";
-import LeftMenuComponent from "@components/LeftMenu/LeftMenuComponent";
-
 document.documentElement.setAttribute("data-theme", "dark");
 </script>
 
 <template>
-    <div class="default-layout">
-        <TopBar />
-        <div class="flex flex-row gap-4">
-            <LeftMenuComponent />
+    <div class="default-layout overflow-hidden">
+        <div class="flex flex-row gap-4 overflow-hidden">
 
-            <div class="content">
+
+            <div class="content overflow-hidden">
                 <slot />
             </div>
         </div>
-        <BottomBar />
     </div>
 </template>
 
